@@ -71,3 +71,19 @@ describe('Test', () => {
 - Edit `spec/rails_helper.rb` to become as: [rails_helper.rb](https://github.com/AlyBadawy/ReactRailsify/blob/main/spec/rails_helper.rb)
 - Edit `spec/spec_helper.rb` to become as: [spec_helper.rb](https://github.com/AlyBadawy/ReactRailsify/blob/main/spec/spec_helper.rb)
 - Create `./spec/support/factory_bot.rb` with the content of: [factory_bot.rb](https://github.com/AlyBadawy/ReactRailsify/blob/main/spec/support/factory_bot.rb)
+
+
+Create a file named `spec\system\pass_spec.rb` with the following content:
+```
+# frozen_string_literal: true
+
+require "rails_helper"
+
+RSpec.describe "Test" do
+  it "Passes" do
+    expect(1 + 1).to eq(2)
+  end
+end
+```
+
+then run `bundle exec rspec`
