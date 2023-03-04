@@ -3,6 +3,20 @@ Setting up a project's dependencies is an important step in ensuring that your d
 
 Here, we'll go through some of the key dependencies that you'll need to set up, including overcommit, esbuild, and Rubocop. By following these steps, you'll be well on your way to building a high-quality web application that showcases the power of these cutting-edge technologies.
 
+### .gitignore
+The .gitignore file is a configuration file in Git that tells the system which files and directories to ignore when tracking changes in a repository. 
+
+Add the following to the end of `.gitignore` file:
+```
+coverage/*
+
+.DS_Store
+.env*
+
+```
+
+Then run the command: `git add --all; git commit -m ".gitignore"`
+
 ### Overcommit
 Overcommit is a popular gem for managing Git hooks in a Rails application. Git hooks are scripts that run automatically at certain points in the Git workflow, such as before a commit is made or after a pull request is merged. Overcommit provides an easy way to manage and configure these hooks, allowing you to enforce coding standards, run tests, and perform other checks before changes are committed to the repository. Overcommit can be customized to fit the needs of your project, with a wide variety of pre-built hooks available out of the box. By using Overcommit, you can improve the quality and consistency of your codebase, while also catching errors and potential issues earlier in the development process.
 
