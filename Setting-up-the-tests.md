@@ -13,6 +13,8 @@ We also use `FactoryBot` for fixtures and building instances of models through t
     "jest": "^28.1.0",
     "react-test-renderer": "^18.1.0",
     "jest-environment-jsdom": "^29.4.3",
+    "@testing-library/jest-dom": "^5.16.1",
+    "ts-jest": "^29.0.5",
   },
   "scripts": {
     "test": "jest --silent --noStackTrace --coverage"
