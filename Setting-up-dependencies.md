@@ -74,7 +74,6 @@ Start by adding the following to your `package.json` file:
 ```
 {
   "dependencies": {
-    "esbuild": "^0.17.10",
     "eslint": "^8.34.0",
     "react": "^18.2.0"
     "@typescript-eslint/eslint-plugin": "^5.53.0",
@@ -93,7 +92,6 @@ Start by adding the following to your `package.json` file:
     "jest": "^29.4.3"
   },
   "scripts": {
-    "build": "esbuild app/javascript/*.* --bundle --sourcemap --outdir=app/assets/builds --public-path=assets",
     "lint": "eslint --quiet --ext .ts,.tsx,.js,.jsx --no-error-on-unmatched-pattern app/javascript/**/*",
     "lint:fix": "eslint --fix --quiet --ext .ts,.tsx,.js,.jsx --no-error-on-unmatched-pattern app/javascript/**/*",
   }
