@@ -30,3 +30,7 @@ To bring that back, and to sort objects correctly, we will use `created_at` as t
   ```
   self.implicit_order_column = :created_at
   ```
+- Run the following command:
+  ```
+  rails db:drop db:create db:migrate
+  ```
