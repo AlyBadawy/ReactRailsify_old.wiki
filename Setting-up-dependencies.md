@@ -47,6 +47,7 @@ Start by adding the following to your `package.json` file:
   "dependencies": {
     "esbuild": "^0.17.10",
     "eslint": "^8.34.0",
+    "react": "^18.2.0"
   },
   "devDependencies": {
     "eslint-config-prettier": "^8.5.0",
@@ -58,6 +59,7 @@ Start by adding the following to your `package.json` file:
     "eslint-plugin-react": "^7.30.1",
     "eslint-plugin-react-hooks": "^4.6.0",
     "eslint-plugin-testing-library": "^5.5.1",
+    "jest": "^29.4.3"
   },
   "scripts": {
     "build": "esbuild app/javascript/*.* --bundle --sourcemap --outdir=app/assets/builds --public-path=assets",
