@@ -32,20 +32,6 @@ end
 ```
 After this, you will need to create a file named `.rubocop.yml` with the contents of: [.rubocop.yml](https://github.com/AlyBadawy/ReactRailsify/blob/main/.rubocop.yml)
 
-### Overcommit
-Overcommit is a popular gem for managing Git hooks in a Rails application. Git hooks are scripts that run automatically at certain points in the Git workflow, such as before a commit is made or after a pull request is merged. Overcommit provides an easy way to manage and configure these hooks, allowing you to enforce coding standards, run tests, and perform other checks before changes are committed to the repository. Overcommit can be customized to fit the needs of your project, with a wide variety of pre-built hooks available out of the box. By using Overcommit, you can improve the quality and consistency of your codebase, while also catching errors and potential issues earlier in the development process.
-
-We use Overcommit to make sure the code quality and meeting specific standards before committing a change to the git repository 
-
-Start by adding `overcommit` to the `GemFile` as:
-```
-group :development do
-  gem 'overcommit'
-end
-```
-then run `bundle install` and create a file named `.overcommit.yml` with the contents of: [.overcommit.yml](https://github.com/AlyBadawy/ReactRailsify/blob/main/.overcommit.yml)
-
-then run the command: `overcommit --install`
 
 ### TypeScript:
 
@@ -117,6 +103,21 @@ Start by adding the following to your `package.json` file:
 After this, create a file named `.eslintrc.json` with the contents of: [.eslintrc.json](https://github.com/AlyBadawy/ReactRailsify/blob/main/.eslintrc.json)
 
 Install the dependencies using `yarn install` and then run `yarn lint` to make sure you don't have any issues
+
+### Overcommit
+Overcommit is a popular gem for managing Git hooks in a Rails application. Git hooks are scripts that run automatically at certain points in the Git workflow, such as before a commit is made or after a pull request is merged. Overcommit provides an easy way to manage and configure these hooks, allowing you to enforce coding standards, run tests, and perform other checks before changes are committed to the repository. Overcommit can be customized to fit the needs of your project, with a wide variety of pre-built hooks available out of the box. By using Overcommit, you can improve the quality and consistency of your codebase, while also catching errors and potential issues earlier in the development process.
+
+We use Overcommit to make sure the code quality and meeting specific standards before committing a change to the git repository 
+
+Start by adding `overcommit` to the `GemFile` as:
+```
+group :development do
+  gem 'overcommit'
+end
+```
+then run `bundle install` and create a file named `.overcommit.yml` with the contents of: [.overcommit.yml](https://github.com/AlyBadawy/ReactRailsify/blob/main/.overcommit.yml)
+
+then run the command: `overcommit --install`
 
 ## Conclusion
 In conclusion, setting up the dependencies for a Rails and React application can seem daunting, but it is an important step in building a high-quality web application. By installing and configuring tools like Rubocop, ESBuild, ESLint, TypeScript, and Overcommit, you can ensure that your code is well-organized, performant, and error-free. These tools can also help improve the developer experience, providing real-time feedback and suggestions that can help you write better code more quickly. While it may take some time to get everything set up just right, the investment is well worth it in terms of the benefits it can provide. With the right tools and configurations in place, you'll be well on your way to building a top-notch web application that showcases the power and flexibility of Rails and React.
