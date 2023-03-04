@@ -63,4 +63,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
 ### Quick start with RTK:
 
+We will provide a React State Slice using the tutorial in: https://redux-toolkit.js.org/tutorials/quick-start#create-a-redux-state-slice
+
 ### Quick start with RTK Query:
