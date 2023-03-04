@@ -5,6 +5,9 @@ We also use `FactoryBot` for fixtures and building instances of models through t
 ### Jest and React Testing Library:
 - To add Jest testing libraries, add the following to your `package.json` file:
   ```
+  "dependencies": {
+    "react-dom": "^18.2.0"
+  },
   "devDependencies": {
     "@babel/preset-env": "^7.17.10",
     "@babel/preset-react": "^7.16.7",
@@ -15,13 +18,32 @@ We also use `FactoryBot` for fixtures and building instances of models through t
     "jest-environment-jsdom": "^29.4.3",
     "@testing-library/jest-dom": "^5.16.1",
     "ts-jest": "^29.0.5",
+    "@types/jest": "^29.4.0",
   },
   "scripts": {
     "test": "jest --silent --noStackTrace --coverage"
   }
   ```
+- Create a file named `app\javascript\jest\jest.setup.ts` with the following content:
+```
+import '@testing-library/jest-dom';
+```
 - Configure Jest by creating a file named `jest.config.js` with the contents of: [jest.config.js](https://github.com/AlyBadawy/ReactRailsify/blob/main/jest.config.js)
 - Run `yarn install`
+-create a file named `app\javascript\jest\pass.test.tsx` with the following content:
+```
+import React from 'react';
+import { render, screen } from '@testing-library/react';
+import '@testing-library/jest-dom/extend-expect';
+
+describe('Test', () => {
+  it('passes!', () => {
+    render(<div>This should pass</div>);
+    const paragraph = screen.getByText('This should pass');
+    expect(paragraph).toBeInTheDocument();
+  });
+});
+```
 - Run `yarn test`
 
 ### RSpec, Capybara and FactoryBot:
