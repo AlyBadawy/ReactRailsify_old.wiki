@@ -12,10 +12,15 @@ We also use `FactoryBot` for fixtures and building instances of models through t
     "babel-jest": "^28.1.0",
     "jest": "^28.1.0",
     "react-test-renderer": "^18.1.0",
+    "jest-environment-jsdom": "^29.4.3",
+  },
+  "scripts": {
+    "test": "jest --silent --noStackTrace --coverage"
   }
   ```
 - Configure Jest by creating a file named `jest.config.js` with the contents of: [jest.config.js](https://github.com/AlyBadawy/ReactRailsify/blob/main/jest.config.js)
 - Run `yarn install`
+- Run `yarn test`
 
 ### RSpec, Capybara and FactoryBot:
 - Update your `./Gemfile` to include the following:
